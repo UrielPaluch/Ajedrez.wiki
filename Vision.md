@@ -1,16 +1,16 @@
 <h1>Visión</h1>
 
-Crear un ajedrez en linea. 
+Crear una plataforma de juegos en linea, en la que se puedan jugar contra amigos. Juegos como el Ajedrez, ta-te-ti, cuatro en linea.
 
 ***
 <h1>Misión</h1>
 
-La misión de nuestro proyecto es crear una plataforma similar a la de GamePidgeon para Android 
+La misión de nuestro proyecto es crear una plataforma similar a la de GamePidgeon para Android. 
 
 ***
 <h1>Posibles Clientes</h1>
 
-Nuestros posibles clientes es cualquier tipo de persona que tenga conexion a internet y un oponente con quien jugar.
+Nuestros posibles clientes es cualquier tipo de persona que tenga conexion a internet y un amigo con quien jugar.
  
 ***
 
@@ -29,4 +29,4 @@ GamePidgeon es para iPhone, entonces nosotros hacemos una para android que va a 
 ***
 <h1>Valor Agregado</h1>
 
-Industria nacional.
+No existe ninguna plataforma similar para Android.
